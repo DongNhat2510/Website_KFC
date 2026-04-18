@@ -1,0 +1,54 @@
+.form-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color: #fff;
+}
+
+.user-form {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.form-page h1 {
+  text-align: center;
+  color: #b00000;
+}
+
+.user-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.user-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.user-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #e60000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.user-form button:hover {
+  background: #b00000;
+}
+
+.user-form p {
+  text-align: center;
+  margin-top: 15px;
+}
